@@ -1,1 +1,1 @@
-Read [Initial Design Draft](master/vd_init.pdf "Initial Design Draft") (German!) to see what this project is about!. 
+Read [Initial Design Draft](https://github.com/TheRealRolandDeschain/VisualDetection/blob/master/vd_init.pdf "Initial Design Draft") (German!) to see what this project is about!. 
