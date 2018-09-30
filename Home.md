@@ -1,1 +1,1 @@
-Read [Initial Design Draft](vd_init.pdf "Initial Design Draft") (German!) to see what this project is about!. 
+Read [Initial Design Draft](/vd_init.pdf "Initial Design Draft") (German!) to see what this project is about!. 
