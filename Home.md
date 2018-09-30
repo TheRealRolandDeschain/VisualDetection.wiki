@@ -1,2 +1,1 @@
-Info will come...eventually.
-[Project Presentation](files/vd_init.pdf "Project Presentation PDF")
+Read [Initial Design Draft](files/vd_init.pdf "Initial Design Draft") (German!) to see what this project is about!. 
